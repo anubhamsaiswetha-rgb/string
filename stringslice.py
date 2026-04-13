@@ -1,0 +1,15 @@
+text="saiswetha"
+name="kavithri"
+word="ramya"
+var="joycemeyer"
+mam="selvanayagi"
+print(text[0:3])
+print(text[3:9])
+print(name[0:4])
+print(name[4:8])
+print(word[0:2])
+print(word[2:5])
+print(var[0:5])
+print(var[5:10])
+print(mam[0:5])
+print(mam[5:11])
